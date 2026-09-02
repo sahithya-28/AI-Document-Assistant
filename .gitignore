@@ -1,0 +1,49 @@
+# Python
+backend/venv/
+venv/
+.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node
+frontend/node_modules/
+node_modules/
+/frontend/dist/
+dist/
+build/
+.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files
+*.env
+.env.*
+!.env.example
+# Local secret/config variants (never commit credentials).
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Temporary artifacts
+backend/chroma_test/
+backend/chroma_test_persist/
+backend/installed_packages.txt
+backend/uploads/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+backend/uploads/
